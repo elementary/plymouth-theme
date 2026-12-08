@@ -1,6 +1,6 @@
 project(
     'io.elementary.plymouth-theme',
-    version: '9.0.0',
+    version: '8.0.0',
     meson_version: '>= 1.3.0'
 )
 
